@@ -1,0 +1,62 @@
+# ========================================
+# 1. 学术科研 / 论文数据库 (直连以利用校园网IP权限)
+# ========================================
+DOMAIN-SUFFIX,ieee.org
+DOMAIN-SUFFIX,nature.com
+DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,elsevier.com
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,wiley.com
+DOMAIN-SUFFIX,acm.org
+DOMAIN-SUFFIX,mdpi.com
+DOMAIN-SUFFIX,tandfonline.com
+DOMAIN-SUFFIX,sagepub.com
+DOMAIN-SUFFIX,bmj.com
+DOMAIN-SUFFIX,iop.org
+DOMAIN-SUFFIX,researchgate.net
+DOMAIN-SUFFIX,orcid.org
+
+# 国内学术
+DOMAIN-SUFFIX,cnki.net
+DOMAIN-SUFFIX,wanfangdata.com.cn
+DOMAIN-SUFFIX,cqvip.com
+DOMAIN-SUFFIX,chaoxing.com
+
+# ==========================================
+# 2. Linux / 开源软件国内镜像站 (加速系统更新)
+# ==========================================
+DOMAIN-SUFFIX,tsinghua.edu.cn
+DOMAIN-SUFFIX,ustc.edu.cn
+DOMAIN-SUFFIX,sjtu.edu.cn
+DOMAIN-SUFFIX,zju.edu.cn
+DOMAIN-SUFFIX,lzu.edu.cn
+DOMAIN-SUFFIX,bfsu.edu.cn
+
+# 企业级镜像站
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,huaweicloud.com
+DOMAIN-SUFFIX,volces.com
+
+# ==========================================
+# 3. 国内代码托管与开发者社区
+# ==========================================
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,csdn.net
+DOMAIN-SUFFIX,juejin.cn
+DOMAIN-SUFFIX,oschina.net
+DOMAIN-SUFFIX,cnblogs.com
+DOMAIN-SUFFIX,jianshu.com
+
+# ==========================================
+# 4. 常用国内大厂 (兜底策略，防止误走代理)
+# ==========================================
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,zhihu.com
